@@ -18,6 +18,7 @@ export const SECCIONES = {
         titulo: 'Artistas destacados', nuevo: '+ Nuevo artista', orden: 'manual', nombre: it => it.nombre,
         campos: [
             { k: 'nombre', tipo: 'linea', label: 'Nombre', req: true },
+            { k: 'web', tipo: 'linea', label: 'Página web (opcional)', ayuda: 'Si ponés un link (https://…), aparece un botón "Web" debajo del nombre.' },
             { k: 'texto', tipo: 'area', label: 'Texto' },
             { k: 'media', tipo: 'media', label: 'Fotos y videos', ayuda: 'La tarjeta toma la forma de la primera foto o video. Si cargás más de uno se ven como carrusel.' },
             BOTON,

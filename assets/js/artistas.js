@@ -10,6 +10,7 @@ try {
             ${mediaHTML(a.media, a.nombre)}
             <div class="card-info">
                 <h3>${esc(a.nombre)}</h3>
+                ${botonHTML(a.web && { texto: 'Web', url: a.web }, 'card-btn card-web')}
                 ${a.texto ? `<p>${esc(a.texto)}</p>` : ''}
                 ${botonHTML(a.boton, 'card-btn')}
             </div>

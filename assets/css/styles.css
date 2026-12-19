@@ -114,6 +114,7 @@ h1 {
     border-radius: 50px; color: var(--light); text-decoration: none; font-size: 13px; letter-spacing: .12em; transition: background .3s, color .3s;
 }
 .card-btn:hover { background: var(--light); color: var(--black); }
+.card-web { display: table; margin: -4px 0 14px; }
 .card-info { transition: opacity .3s; }
 .card.reproduciendo .card-info { opacity: 0; }
 .play {
